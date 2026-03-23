@@ -10,7 +10,7 @@ Guardrails anti-ruído:
 """
 
 from dataclasses import dataclass, field
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from typing import Literal
 
 Severity = Literal["info", "warning", "critical"]
