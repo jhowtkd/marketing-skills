@@ -2,8 +2,6 @@
 
 from __future__ import annotations
 
-import pytest
-
 from vm_webapp.onboarding_personalization import (
     PersonalizationPolicy,
     PolicyStatus,

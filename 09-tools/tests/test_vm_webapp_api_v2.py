@@ -1,6 +1,5 @@
 """Integration tests for API v2 endpoints."""
 
-import pytest
 from fastapi.testclient import TestClient
 
 

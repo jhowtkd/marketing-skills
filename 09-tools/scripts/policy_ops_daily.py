@@ -39,7 +39,6 @@ from vm_webapp.policy_ops_engine import (
     PolicyOpsEngine,
     RecommendationAction,
     RecommendationStatus,
-    get_pending_recommendations,
 )
 
 
